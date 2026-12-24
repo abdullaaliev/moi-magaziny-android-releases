@@ -1,18 +1,38 @@
-<p align="center">
-  <img src="images/cover.png" width="100%" alt="Мои магазины для Android. Заказы, расходы и прибыль на Wildberries и Ozon">
-</p>
+# Мои магазины для Windows, Mac и Android
 
-<p align="center">
-  <a href="https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk"><img src="images/download.png" width="248" alt="Скачать APK для Android 8.0 и новее"></a>
-</p>
+Заказы, расходы и прибыль на Wildberries и Ozon. В версии **1.3.0** можно перенести магазины с Android по QR-коду и сразу работать на компьютере.
 
-<p align="center">
-  <a href="https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest">Что нового</a> ·
-  <a href="https://github.com/abdullaaliev/moi-magaziny-android-releases/releases">Все версии</a> ·
-  <a href="https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/SHA256.txt">SHA-256</a>
-</p>
+| Устройство | Скачать | Запуск |
+| --- | --- | --- |
+| Windows x64 | **[Скачать для Windows](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Windows-x64.zip)** | Распакуйте весь ZIP в отдельную папку и запустите `Marketplace.exe`. |
+| MacBook с чипом Apple M1, M2, M3 или новее | **[Скачать для Mac с чипом Apple](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-arm64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
+| MacBook с процессором Intel | **[Скачать для Mac с Intel](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-x64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
+| Android 8.0 и новее | **[Скачать для Android](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk)** | Установите APK поверх текущего приложения. Не удаляйте старую версию. |
 
-Сравните заказы на WB и Ozon за день. Выберите товар по фотографии и посмотрите, сколько прибыли он принёс за неделю. При первом запуске доступны демоданные без ключей API.
+[Что нового](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest) · [Все версии](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases) · [Контрольные суммы SHA-256](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/SHA256.txt)
+
+Для Mac нужна macOS 13 или новее. Тип чипа указан в меню Apple → «Об этом Mac». Версия для Windows без подписи издателя. Версии для Mac подписаны локально и не прошли нотариальную проверку Apple. Если macOS предупреждает о разработчике, см. [инструкцию Apple](https://support.apple.com/ru-ru/102445).
+
+## Как перенести магазины с телефона на компьютер
+
+1. Обновите «Мои магазины» на Android и на компьютере до версии 1.3.0 или новее. Подключите оба устройства к одной доверенной сети Wi-Fi.
+2. При первом запуске на компьютере нажмите **Импортировать с телефона**. Позже эта кнопка доступна в настройках по нажатию на букву профиля.
+3. В приложении на телефоне нажмите **букву профиля → Передать на компьютер**. Разрешите доступ к камере и отсканируйте QR-код на экране компьютера.
+4. Сверьте шесть цифр на обоих экранах. Если они совпадают, нажмите **Код совпадает, передать**. Дождитесь сообщения о завершении. На компьютере откроется ваш профиль.
+
+Приложение копирует подключения WB и Ozon вместе с API-ключами и Client ID, историю заказов, отчёты, товары, фотографии, связи карточек, себестоимость, планы и настройки. Ключей в QR-коде нет. Данные идут напрямую по зашифрованному соединению между устройствами. Копия может занимать до 128 МБ.
+
+**На телефоне всё остаётся. Повторный импорт заменяет данные и ключи на компьютере.** После переноса оба устройства могут получать свежие данные от площадок. Изменения цен и другие ручные правки сохраняются отдельно.
+
+Если подключение не удаётся, проверьте, что устройства видят друг друга в локальной сети. В гостевой сети связь между устройствами может быть запрещена. Если на компьютере несколько сетей, выберите нужную под инструкцией. QR-код действует три минуты. Сканируйте код только на своём компьютере и никому не отправляйте его снимок.
+
+## На компьютере
+
+[![Демонстрационная сводка с графиком прибыли, планом и заказами по артикулам](images/desktop.png)](images/desktop.png)
+
+В «Финансах» доступны два вида отчёта. Выберите **По неделям** для разбора прибыли по отдельным товарам или **За период** для общей таблицы. В настройках можно проверить обновления приложения.
+
+## На телефоне
 
 <p align="center">
   <a href="images/summary.png"><img src="images/summary.png" width="32%" alt="Сводка заказов WB и Ozon за сегодня и график за 14 дней"></a>
@@ -46,7 +66,7 @@
 - Нажмите на сумму и посмотрите, как она рассчитана. При смене площадки приложение сохраняет период и положение общих столбцов. У WB и Ozon свои итоги и свой выбор товара.
 - Выгрузите выбранный отчёт в **CSV**. Крестик рядом с артикулом вернёт все товары.
 
-## Как начать
+## Как подключить магазины с нуля на Android
 
 1. [Скачайте APK](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk) на телефон и откройте файл. Нужен Android 8.0 или новее с актуальным Android System WebView.
 2. Нажмите **А** справа вверху, выберите светлую или тёмную тему и подключите нужные площадки. Вводите ключи API только в приложении.
