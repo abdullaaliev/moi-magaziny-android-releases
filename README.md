@@ -1,21 +1,25 @@
 # Мои магазины для Windows, Mac и Android
 
-Заказы, расходы и прибыль на Wildberries и Ozon. В версии **1.3.0** можно перенести магазины с Android по QR-коду и сразу работать на компьютере.
+Заказы, расходы и прибыль на Wildberries и Ozon. Перенесите магазины с Android по QR-коду и сразу работайте на компьютере.
 
 | Устройство | Скачать | Запуск |
 | --- | --- | --- |
-| Windows x64 | **[Скачать для Windows](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Windows-x64.zip)** | Распакуйте весь ZIP в отдельную папку и запустите `Marketplace.exe`. |
+| Windows x64 | **[Скачать для Windows · 1.3.1](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/download/v1.3.1/Marketplace-Windows-x64.zip)** | Распакуйте весь ZIP в отдельную папку и запустите `Marketplace.exe`. |
 | MacBook с чипом Apple M1, M2, M3 или новее | **[Скачать для Mac с чипом Apple](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-arm64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
 | MacBook с процессором Intel | **[Скачать для Mac с Intel](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-x64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
 | Android 8.0 и новее | **[Скачать для Android](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk)** | Установите APK поверх текущего приложения. Не удаляйте старую версию. |
 
-[Что нового](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest) · [Все версии](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases) · [Контрольные суммы SHA-256](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/SHA256.txt)
+[Что нового в Windows](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/tag/v1.3.1) · [Все версии](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases) · [SHA-256 для Windows](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/download/v1.3.1/SHA256.txt) · [SHA-256 для Mac и Android](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/SHA256.txt)
 
 Для Mac нужна macOS 13 или новее. Тип чипа указан в меню Apple → «Об этом Mac». Версия для Windows без подписи издателя. Версии для Mac подписаны локально и не прошли нотариальную проверку Apple. Если macOS предупреждает о разработчике, см. [инструкцию Apple](https://support.apple.com/ru-ru/102445).
 
+**Windows 1.3.1** увеличивает фото артикулов в списках. Наведите мышь на снимок, чтобы рассмотреть его крупнее. Уберите курсор или нажмите Esc, чтобы закрыть просмотр.
+
+Для обновления выберите **Выход** в меню значка «Мои магазины» рядом с часами. Распакуйте весь архив в новую папку и запустите `Marketplace.exe` под той же учётной записью Windows. Ваши магазины и ключи сохранятся. Повторно сканировать QR-код не нужно.
+
 ## Как перенести магазины с телефона на компьютер
 
-1. Обновите «Мои магазины» на Android и на компьютере до версии 1.3.0 или новее. Подключите оба устройства к одной доверенной сети Wi-Fi.
+1. Обновите «Мои магазины» на Android и на компьютере до версии 1.3.0 или новее. Подключите оба устройства к одной доверенной локальной сети. Компьютер может быть подключён кабелем, а телефон по Wi-Fi.
 2. При первом запуске на компьютере нажмите **Импортировать с телефона**. Позже эта кнопка доступна в настройках по нажатию на букву профиля.
 3. В приложении на телефоне нажмите **букву профиля → Передать на компьютер**. Разрешите доступ к камере и отсканируйте QR-код на экране компьютера.
 4. Сверьте шесть цифр на обоих экранах. Если они совпадают, нажмите **Код совпадает, передать**. Дождитесь сообщения о завершении. На компьютере откроется ваш профиль.
@@ -27,6 +31,8 @@
 Если подключение не удаётся, проверьте, что устройства видят друг друга в локальной сети. В гостевой сети связь между устройствами может быть запрещена. Если на компьютере несколько сетей, выберите нужную под инструкцией. QR-код действует три минуты. Сканируйте код только на своём компьютере и никому не отправляйте его снимок.
 
 ## На компьютере
+
+[![Заказы в Windows с увеличенной фотографией рядом с артикулом и названием](images/windows-photos.png)](images/windows-photos.png)
 
 [![Демонстрационная сводка с графиком прибыли, планом и заказами по артикулам](images/desktop.png)](images/desktop.png)
 
