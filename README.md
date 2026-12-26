@@ -1,21 +1,31 @@
-# Мои магазины для Windows, Mac и Android
+# Мои магазины для Android, Windows и Mac
 
-Заказы, расходы и прибыль на Wildberries и Ozon. Перенесите магазины с Android по QR-коду и сразу работайте на компьютере.
+Заказы, расходы и прибыль на Wildberries и Ozon. В версии **1.3.2** можно задать общую ставку УСН и посмотреть налог по выбранному артикулу. Фотографии товаров стали крупнее на всех устройствах.
 
-| Устройство | Скачать | Запуск |
-| --- | --- | --- |
-| Windows x64 | **[Скачать для Windows · 1.3.1](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/download/v1.3.1/Marketplace-Windows-x64.zip)** | Распакуйте весь ZIP в отдельную папку и запустите `Marketplace.exe`. |
-| MacBook с чипом Apple M1, M2, M3 или новее | **[Скачать для Mac с чипом Apple](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-arm64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
-| MacBook с процессором Intel | **[Скачать для Mac с Intel](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-x64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
-| Android 8.0 и новее | **[Скачать для Android](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk)** | Установите APK поверх текущего приложения. Не удаляйте старую версию. |
+| Скачать версию 1.3.2 | Как установить |
+| --- | --- |
+| **[Android 8+ · APK](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk)** | Откройте APK и нажмите «Обновить». Прежнюю версию оставьте на месте. |
+| **[Windows x64 · ZIP](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Windows-x64.zip)** | Распакуйте весь ZIP в новую папку и запустите `Marketplace.exe`. |
+| **[Mac с чипом Apple · ZIP](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-arm64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
+| **[Mac с Intel · ZIP](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-macOS-x64.zip)** | Распакуйте ZIP и перенесите «Мои магазины» в «Программы». |
 
-[Что нового в Windows](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/tag/v1.3.1) · [Все версии](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases) · [SHA-256 для Windows](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/download/v1.3.1/SHA256.txt) · [SHA-256 для Mac и Android](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/SHA256.txt)
+[Что нового](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest) · [Все версии](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases) · [Контрольные суммы SHA-256](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/SHA256.txt)
 
-Для Mac нужна macOS 13 или новее. Тип чипа указан в меню Apple → «Об этом Mac». Версия для Windows без подписи издателя. Версии для Mac подписаны локально и не прошли нотариальную проверку Apple. Если macOS предупреждает о разработчике, см. [инструкцию Apple](https://support.apple.com/ru-ru/102445).
+**Обновление с сохранением данных.** На Windows закройте приложение через значок рядом с часами → «Выход». На Mac завершите его через ⌘Q и при копировании выберите «Заменить». Запускайте обновление под той же учётной записью. Повторно сканировать QR-код не нужно. Если устройства уже настроены, введите процент на каждом из них.
 
-**Windows 1.3.1** увеличивает фото артикулов в списках. Наведите мышь на снимок, чтобы рассмотреть его крупнее. Уберите курсор или нажмите Esc, чтобы закрыть просмотр.
+Для Mac нужна macOS 13 или новее. В меню Apple → «Об этом Mac» проверьте тип процессора. Для M1, M2, M3 и новее выберите «Mac с чипом Apple». Версия для Windows без подписи издателя. Версии для Mac подписаны локально и не прошли нотариальную проверку Apple. Если macOS предупреждает о разработчике, см. [инструкцию Apple](https://support.apple.com/ru-ru/102445).
 
-Для обновления выберите **Выход** в меню значка «Мои магазины» рядом с часами. Распакуйте весь архив в новую папку и запустите `Marketplace.exe` под той же учётной записью Windows. Ваши магазины и ключи сохранятся. Повторно сканировать QR-код не нужно.
+## Как посчитать УСН с продаж
+
+В **Финансах** под поиском артикула нажмите **Налог УСН → Указать %**. Введите свою ставку, например **6**, и нажмите **Сохранить**. На компьютере эта настройка есть и в отчёте **За период**. Суммы меняются при выборе площадки, дат или товара. На компьютере наведите мышь на фотографию, чтобы увеличить её.
+
+Режим рассчитан на **УСН «Доходы» без НДС**. Одна ставка действует для WB и Ozon на устройстве во всех периодах. Налог уменьшает операционную прибыль. Очистите поле и сохраните, чтобы вернуться к прежним ставкам по товарам и датам. Прибыль из импортированного CSV не пересчитывается.
+
+Если покупатели заплатили 10 000 ₽, а вы вернули им 1 000 ₽, база по этим продажам составит 9 000 ₽. При ставке 6% это 540 ₽, даже если на счёт пришло меньше. Учитываются корректировки продаж. Комиссии, логистика и себестоимость базу не уменьшают. Прочерк означает, что данных для расчёта не хватает.
+
+**Это оценка по датам отчёта.** Перед уплатой сверьте даты поступления денег площадке и возвратов, отдельные денежные компенсации и другие доходы с начала года. Скидочные баллы за услуги площадки отдельно не прибавляются. Уменьшение на взносы и ранее начисленные авансы не учтены. См. разъяснения ФНС об [оплате и возвратах](https://www.nalog.gov.ru/rn03/news/activities_fts/16317578/), [скидках и баллах](https://www.nalog.gov.ru/rn77/about_fts/about_nalog/16680502/) и [страховых взносах ИП](https://www.nalog.gov.ru/rn77/taxation/taxes/usn/16611776/).
+
+[![База УСН и оценка налога при ставке 6% на демоданных](images/usn.png)](images/usn.png)
 
 ## Как перенести магазины с телефона на компьютер
 
@@ -43,7 +53,7 @@
 <p align="center">
   <a href="images/summary.png"><img src="images/summary.png" width="32%" alt="Сводка заказов WB и Ozon за сегодня и график за 14 дней"></a>
   <a href="images/products.png"><img src="images/products.png" width="32%" alt="Общий каталог с фотографиями и себестоимостью товаров"></a>
-  <a href="images/picker.png"><img src="images/picker.png" width="32%" alt="Выбор артикула по фото для недельного отчёта WB"></a>
+  <a href="images/usn-android.png"><img src="images/usn-android.png" width="32%" alt="Как задать ставку УСН и посмотреть расчёт по продажам на Android"></a>
 </p>
 
 <p align="center"><sub>Все снимки сделаны на тестовых данных. Нажмите для увеличения.</sub></p>
@@ -76,7 +86,7 @@
 
 1. [Скачайте APK](https://github.com/abdullaaliev/moi-magaziny-android-releases/releases/latest/download/Marketplace-Android.apk) на телефон и откройте файл. Нужен Android 8.0 или новее с актуальным Android System WebView.
 2. Нажмите **А** справа вверху, выберите светлую или тёмную тему и подключите нужные площадки. Вводите ключи API только в приложении.
-3. Откройте **Товары → Загрузить из API**, проверьте сопоставление карточек и укажите себестоимость. Если ставка налога не задана, приложение покажет операционную прибыль до налога.
+3. Откройте **Товары → Загрузить из API**, проверьте сопоставление карточек и укажите себестоимость. Если общая ставка и отдельные ставки не заданы, прибыль показана до налога.
 
 При включённом автообновлении приложение планирует фоновую проверку каждые пять часов. По понедельникам с 08:00 по Москве оно запрашивает отчёт за прошлую неделю. Время получения зависит от готовности данных площадки и ограничений Android.
 
